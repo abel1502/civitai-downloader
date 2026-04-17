@@ -1,5 +1,3 @@
-[English](README.md) | [日本語](README_JP.md)
-
 # Civitai Downloader
 ![image](https://github.com/user-attachments/assets/a91e16d0-97ad-4d89-943c-247145ed474b)
 
