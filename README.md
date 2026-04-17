@@ -7,7 +7,7 @@ This is an extension that allows you to download preview images and metadata alo
 ## Installation
 1. Install TamperMonkey on your browser.
 2. Access the following URL:
-   [https://github.com/abel1502/civitai-downloader/raw/main/civitai-downloader.user.js](https://github.com/nihedon/civitai-downloader/raw/main/civitai-downloader.user.js)
+   [https://github.com/abel1502/civitai-downloader/raw/main/civitai-downloader.user.js](https://github.com/nihedon/civitai-downloader/raw/abel-tweak/civitai-downloader.user.js)
 3. Follow the instructions from TamperMonkey to install.
 4. Open TamperMonkey settings (global, not per-script).
 5. In **General**, set *Config Mode* to *Advanced*.
